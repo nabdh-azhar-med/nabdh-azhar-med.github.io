@@ -7,13 +7,9 @@
     <meta name="theme-color" content="#05201b" />
     <title>نبض | جارٍ الرجوع للرئيسية</title>
     <script>
-      // GitHub Pages project sites live under /<repository>/. Send unknown
-      // paths back to the app root instead of showing a dead-end 404.
-      (function () {
-        var parts = window.location.pathname.split("/").filter(Boolean);
-        var base = parts.length ? "/" + parts[0] + "/" : "/";
-        window.location.replace(base);
-      })();
+      // This is a GitHub Pages user site served from the domain root. Send
+      // unknown paths back to the app root instead of showing a dead-end 404.
+      window.location.replace("/");
     </script>
   </head>
   <body style="font-family: sans-serif; text-align: center; padding: 2rem; background: #05201b; color: #f5f2ea">

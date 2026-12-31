@@ -13,7 +13,7 @@
   ضغطة منه.
 */
 
-const VERSION = 'nabd-v5';
+const VERSION = 'nabd-v6';
 const CACHE = 'nabd-' + VERSION;
 
 const BASE = new URL('./', self.location.href);

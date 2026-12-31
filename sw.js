@@ -13,7 +13,7 @@
   ضغطة منه.
 */
 
-const VERSION = 'nabd-v4';
+const VERSION = 'nabd-v5';
 const CACHE = 'nabd-' + VERSION;
 
 const BASE = new URL('./', self.location.href);
@@ -28,6 +28,7 @@ const SHELL = [
   'index.html',
   'assets/app.css',
   'assets/pwa.js',
+  'assets/hero.js',
   'assets/images-1.js',
   'assets/images-2.js',
   'assets/images-3.js',
@@ -50,6 +51,7 @@ const HOT = new Set([
   abs('assets/app.js'),
   abs('assets/app.css'),
   abs('assets/pwa.js'),
+  abs('assets/hero.js'),
   abs('assets/images-1.js'),
   abs('assets/images-2.js'),
   abs('assets/images-3.js'),

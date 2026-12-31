@@ -8,8 +8,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#05201b",
-  "theme_color": "#05201b",
+  "background_color": "#0b2620",
+  "theme_color": "#0b2620",
   "categories": ["education", "medical", "productivity"],
   "prefer_related_applications": false,
   "icons": [

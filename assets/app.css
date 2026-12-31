@@ -9,3 +9,31 @@ nav[aria-label="التنقل الرئيسي"]{position:fixed;inset-inline:0;bott
 nav[aria-label="التنقل الرئيسي"] button{min-height:4rem;padding:.55rem .15rem .45rem;font-size:.75rem;line-height:1.15;color:var(--dim)}
 nav[aria-label="التنقل الرئيسي"] button[aria-current="page"]{color:var(--accent);background:var(--surface2);box-shadow:inset 0 3px 0 var(--accent)}
 @media (min-width:40rem){img[alt^="رسم هادئ"]{height:clamp(18.75rem,34vw,26.25rem)}nav[aria-label="التنقل الرئيسي"] button{font-size:.8125rem}}
+
+/* Nabdh softer theme + mobile header + 4-item bottom nav (2026-12-31) */
+:root,:root[data-theme=dark]{--bg:#0b2620;--surface:#12332c;--surface2:#1a4238;--text:#f7f3e8;--dim:#b9cdc2;--border:#2a554a;--accent:#4cc9a7;--on-accent:#06231c;--gold:#dcbf85;--teal:#7fd1bd;--good:#5fd68f;--good-bg:#123c2a;--bad:#f19a94;--bad-bg:#40201f;--warn-bg:#3d3418;--warn-text:#ecd9a0;--warn-border:#9a7f3c;--radius:18px}
+:root[data-theme=light]{--bg:#f7f4ea;--surface:#fffdf6;--surface2:#eaf1e7;--text:#17352e;--dim:#5c7167;--border:#d9e3d6;--accent:#17705f;--on-accent:#fff;--gold:#97742a;--teal:#1b7f6e;--good:#177a4c;--good-bg:#e6f4e9;--bad:#b23a34;--bad-bg:#fbeae8;--warn-bg:#fbf2d8;--warn-text:#7a5f14;--warn-border:#dcc27e;--radius:18px}
+body{line-height:1.65;letter-spacing:.1px}
+main p,main li{line-height:1.75}
+.rounded-xl{border-radius:1rem}
+.rounded-2xl{border-radius:1.3rem}
+.rounded-3xl{border-radius:1.8rem}
+.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+nav[aria-label="التنقل الرئيسي"]>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+nav[aria-label="التنقل الرئيسي"]{border-top:1px solid var(--border);box-shadow:0 -.4rem 1.4rem rgb(0 0 0/.18)}
+button{transition:background-color .25s ease,border-color .25s ease,color .25s ease,transform .25s ease}
+header{max-width:100vw}
+header>div{max-width:min(72rem,100%);box-sizing:border-box}
+header form{min-width:0}
+header button{white-space:nowrap}
+@media (max-width:40rem){
+  header>div{gap:.45rem;padding-inline:.65rem;padding-block:.6rem}
+  header form{flex:1 1 100%;order:3}
+  header form input{width:100%;min-width:0;box-sizing:border-box}
+  header button{padding-inline:.65rem;font-size:.82rem}
+  main.max-w-5xl{padding-inline:.7rem}
+}
+@media (prefers-reduced-motion:reduce){button{transition:none}}
+main .grid>*{min-width:0}
+main button{max-width:100%}
+main .truncate{max-width:100%}

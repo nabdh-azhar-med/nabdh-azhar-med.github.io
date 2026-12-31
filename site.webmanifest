@@ -1,5 +1,6 @@
 {
-  "name": "نبض — منصة دراسة طب الأزهر – دمياط",
+  "id": "./",
+  "name": "نبض — منصة دراسة طب الأزهر دمياط",
   "short_name": "نبض",
   "description": "موقع مذاكرة مفتوح لطلاب الفرقة الأولى بكلية الطب بدمياط، جامعة الأزهر: منهج بالموديولات والمواد، أسئلة MCQ ومقالية بشرحها، امتحانات بتصحيح فوري، أخطاء ومفضلة، مصطلحات وفلاش كاردز بالإنجليزية مع ترجمة عربية، ولعبة مطابقة الكلمات والتعريفات. تقدمك يتحفظ على جهازك.",
   "lang": "ar",
@@ -9,7 +10,27 @@
   "display": "standalone",
   "background_color": "#05201b",
   "theme_color": "#05201b",
+  "categories": ["education", "medical", "productivity"],
+  "prefer_related_applications": false,
   "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
     {
       "src": "./favicon.svg",
       "sizes": "any",

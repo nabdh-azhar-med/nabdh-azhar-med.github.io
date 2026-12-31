@@ -2,7 +2,7 @@
 
 موقع مذاكرة مفتوح لطلاب الفرقة الأولى بكلية الطب بدمياط، جامعة الأزهر.
 
-**الموقع المباشر:** https://dr-mansourkhaled-maker.github.io/-Azhar-med-study-/
+**الموقع المباشر:** https://nabdh-azhar-med.github.io/
 
 ## ماذا يقدم؟
 

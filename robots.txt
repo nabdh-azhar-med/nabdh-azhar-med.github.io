@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mansourr543salem1-maker.github.io/-Azhar-med-study-/sitemap.xml
+Sitemap: https://nabdh-azhar-med.github.io/sitemap.xml

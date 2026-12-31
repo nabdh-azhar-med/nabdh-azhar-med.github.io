@@ -13,7 +13,7 @@
   ضغطة منه.
 */
 
-const VERSION = 'nabd-v1';
+const VERSION = 'nabd-v2';
 const CACHE = 'nabd-' + VERSION;
 
 const BASE = new URL('./', self.location.href);
@@ -28,6 +28,10 @@ const SHELL = [
   'index.html',
   'assets/app.css',
   'assets/pwa.js',
+  'assets/images-1.js',
+  'assets/images-2.js',
+  'assets/images-3.js',
+  'assets/images-4.js',
   'site.webmanifest',
   'favicon.svg',
   'icon-192.png',
@@ -46,6 +50,10 @@ const HOT = new Set([
   abs('assets/app.js'),
   abs('assets/app.css'),
   abs('assets/pwa.js'),
+  abs('assets/images-1.js'),
+  abs('assets/images-2.js'),
+  abs('assets/images-3.js'),
+  abs('assets/images-4.js'),
   abs('site.webmanifest')
 ]);
 

@@ -5,7 +5,7 @@
   التطبيق الكبير، ويقدّمهم بدون إنترنت.
 
   ⚠️ مهم للنشر: كل مرة تتغيّر فيها index.html أو assets/app.js أو
-  assets/app.css أو الأيقونات، غيّر VERSION (مثلاً nabd-v3). التغيير
+  assets/app.css أو الأيقونات، غيّر VERSION (مثلاً nabd-v4). التغيير
   بيخلّي النسخة الجديدة تعيد تنزيل كل الملفات المخزّنة من جديد، فأي
   مستخدم عنده النسخة القديمة هيشوف التحديث فورًا.
   لو نسيت تغيّرها، الملفات بتتحدّث في الخلفية والمستخدم بياخد شريط
@@ -13,7 +13,7 @@
   ضغطة منه.
 */
 
-const VERSION = 'nabd-v3';
+const VERSION = 'nabd-v4';
 const CACHE = 'nabd-' + VERSION;
 
 const BASE = new URL('./', self.location.href);
